@@ -1,0 +1,74 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  color: #f1f1f1;
+  background-color: #121212;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+h1 {
+  color: #00ffae;
+  margin-bottom: 30px;
+}
+
+.tabs {
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  background-color: #1f1f1f;
+  color: #fff;
+  border: 1px solid #00ffae;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background-color: #00ffae;
+  color: #000;
+}
+
+.form {
+  background-color: #1f1f1f;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  width: 80%;
+  max-width: 600px;
+}
+
+textarea {
+  width: 100%;
+  border-radius: 10px;
+  padding: 10px;
+  border: none;
+  margin-bottom: 15px;
+}
+
+button {
+  background-color: #00ffae;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  color: #000;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #00e69c;
+}
+
+.result-box {
+  margin-top: 30px;
+  background-color: #1f1f1f;
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
